@@ -1,0 +1,247 @@
+{
+  "season": 2023,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2023_F1_Academy_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spielberg Round",
+      "date": "2023-04-29",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Amna Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Valencia Round",
+      "date": "2023-05-07",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hamda Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bianca Bustamante",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Barcelona Round",
+      "date": "2023-05-21",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emely de Heus",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Amna Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Léna Bühler",
+              "team": "ART Grand Prix"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "date": "2023-06-25",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hamda Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carrie Schreiner",
+              "team": "ART Grand Prix"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hamda Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monza Round",
+      "date": "2023-07-09",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Léna Bühler",
+              "team": "ART Grand Prix"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bianca Bustamante",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Le Castellet Round",
+      "date": "2023-07-30",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nerea Martí",
+              "team": "Mercantile Campos Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austin Round",
+      "date": "2023-10-22",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marta García",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hamda Al Qubaisi",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jessica Edgar",
+              "team": "Rodin Carlin"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

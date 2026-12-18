@@ -1,0 +1,184 @@
+{
+  "season": 2024,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2024_F1_Academy_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Jeddah Round",
+      "date": "2024-03-09",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Doriane Pin",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Miami Round",
+      "date": "2024-05-05",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Barcelona Round",
+      "date": "2024-06-23",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Chloe Chambers",
+              "team": "Campos Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "date": "2024-08-25",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Doriane Pin",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Singapore Round",
+      "date": "2024-09-22",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Lusail Round",
+      "date": "2024-12-01",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Doriane Pin",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Abu Dhabi Round",
+      "date": "2024-12-08",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Abbi Pulling",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Maya Weug",
+              "team": "Prema Racing"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

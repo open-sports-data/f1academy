@@ -1,0 +1,315 @@
+{
+  "competition": "F1 Academy",
+  "season": 2026,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Shanghai Round",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "country": "CN",
+      "official_name": "F1 Academy Shanghai Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-03-13",
+          "time": "01:10"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-03-13",
+          "time": "06:10"
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2026-03-14",
+          "time": "05:45",
+          "result": {
+            "winner": "Nina Gademan",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2026-03-15",
+          "time": "02:40",
+          "result": {
+            "winner": "Emma Felbermayr",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Emma Felbermayr",
+        "team": "Rodin Motorsport"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Montreal Round",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "CA",
+      "official_name": "F1 Academy Montreal Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-05-22",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Opening Race",
+          "date": "2026-05-23",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Reverse Grid Race",
+          "date": "2026-05-23",
+          "time": null,
+          "result": {
+            "winner": "Mathilda Paatz",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Feature Race",
+          "date": "2026-05-24",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alisha Palmowski",
+        "team": "Campos Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Silverstone Round",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "F1 Academy Silverstone Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-07-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-07-03",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2026-07-04",
+          "time": null,
+          "result": {
+            "winner": "Emma Felbermayr",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2026-07-05",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alisha Palmowski",
+        "team": "Campos Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "country": "NL",
+      "official_name": "F1 Academy Zandvoort Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-08-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-08-21",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2026-08-22",
+          "time": null,
+          "result": {
+            "winner": "Payton Westcott",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2026-08-23",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alisha Palmowski",
+        "team": "Campos Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austin Round",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "F1 Academy Austin Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-10-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-10-23",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Opening Race",
+          "date": "2026-10-24",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Reverse Grid Race",
+          "date": "2026-10-24",
+          "time": null,
+          "result": {
+            "winner": "Alba Larsen",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Feature Race",
+          "date": "2026-10-25",
+          "time": null,
+          "result": {
+            "winner": "Nina Gademan",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nina Gademan",
+        "team": "MP Motorsport"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Las Vegas Round",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Paradise",
+      "country": "US",
+      "official_name": "F1 Academy Las Vegas Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2026-11-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-11-19",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2026-11-20",
+          "time": null,
+          "result": {
+            "winner": "Alba Larsen",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2026-11-21",
+          "time": null,
+          "result": {
+            "winner": "Alisha Palmowski",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alisha Palmowski",
+        "team": "Campos Racing"
+      }
+    }
+  ]
+}

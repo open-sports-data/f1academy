@@ -1,0 +1,177 @@
+{
+  "season": 2026,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_F1_Academy_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Shanghai Round",
+      "date": "2026-03-15",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nina Gademan",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emma Felbermayr",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Montreal Round",
+      "date": "2026-05-24",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mathilda Paatz",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Silverstone Round",
+      "date": "2026-07-05",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emma Felbermayr",
+              "team": "Rodin Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "date": "2026-08-23",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Payton Westcott",
+              "team": "Prema Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austin Round",
+      "date": "2026-10-25",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alba Larsen",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R3": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nina Gademan",
+              "team": "MP Motorsport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Las Vegas Round",
+      "date": "2026-11-21",
+      "sessions": {
+        "R1": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alba Larsen",
+              "team": "MP Motorsport"
+            }
+          ]
+        },
+        "R2": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alisha Palmowski",
+              "team": "Campos Racing"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "competition": "F1 Academy",
+  "season": 2023,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spielberg Round",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "AT",
+      "official_name": "F1 Academy Spielberg Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-04-28",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-04-28",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-04-28",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-04-28",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-04-29",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-04-29",
+          "time": null,
+          "result": {
+            "winner": "Amna Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-04-29",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marta García",
+        "team": "Prema Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Valencia Round",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "F1 Academy Valencia Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-05-05",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-05-05",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-05-05",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-05-05",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-05-06",
+          "time": null,
+          "result": {
+            "winner": "Hamda Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-05-06",
+          "time": null,
+          "result": {
+            "winner": "Bianca Bustamante",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-05-07",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marta García",
+        "team": "Prema Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Barcelona Round",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "F1 Academy Barcelona Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-05-19",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-05-19",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-05-19",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-05-19",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-05-20",
+          "time": null,
+          "result": {
+            "winner": "Emely de Heus",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-05-20",
+          "time": null,
+          "result": {
+            "winner": "Amna Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-05-21",
+          "time": null,
+          "result": {
+            "winner": "Léna Bühler",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Léna Bühler",
+        "team": "ART Grand Prix"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "country": "NL",
+      "official_name": "F1 Academy Zandvoort Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-06-23",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-06-23",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-06-23",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-06-23",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-06-24",
+          "time": null,
+          "result": {
+            "winner": "Hamda Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-06-25",
+          "time": null,
+          "result": {
+            "winner": "Carrie Schreiner",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-06-25",
+          "time": null,
+          "result": {
+            "winner": "Hamda Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hamda Al Qubaisi",
+        "team": "MP Motorsport"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monza Round",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "F1 Academy Monza Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-07-08",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-07-08",
+          "time": null,
+          "result": {
+            "winner": "Léna Bühler",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-07-09",
+          "time": null,
+          "result": {
+            "winner": "Bianca Bustamante",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bianca Bustamante",
+        "team": "Prema Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Le Castellet Round",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "F1 Academy Le Castellet Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-07-29",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-07-29",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-07-29",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-07-29",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-07-30",
+          "time": null,
+          "result": {
+            "winner": "Nerea Martí",
+            "team": "Mercantile Campos Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-07-30",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-07-30",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marta García",
+        "team": "Prema Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austin Round",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "F1 Academy Austin Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-10-20",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-10-20",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2023-10-20",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2023-10-20",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2023-10-21",
+          "time": null,
+          "result": {
+            "winner": "Marta García",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2023-10-21",
+          "time": null,
+          "result": {
+            "winner": "Hamda Al Qubaisi",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2023-10-22",
+          "time": null,
+          "result": {
+            "winner": "Jessica Edgar",
+            "team": "Rodin Carlin"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jessica Edgar",
+        "team": "Rodin Carlin"
+      }
+    }
+  ]
+}

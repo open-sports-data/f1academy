@@ -1,0 +1,347 @@
+{
+  "competition": "F1 Academy",
+  "season": 2024,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Jeddah Round",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "country": "SA",
+      "official_name": "F1 Academy Jeddah Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-03-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-03-07",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-03-08",
+          "time": null,
+          "result": {
+            "winner": "Doriane Pin",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-03-09",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Abbi Pulling",
+        "team": "Rodin Motorsport"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Miami Round",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens",
+      "country": "US",
+      "official_name": "F1 Academy Miami Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-05-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-05-03",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-05-04",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-05-05",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Abbi Pulling",
+        "team": "Rodin Motorsport"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Barcelona Round",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "F1 Academy Barcelona Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-06-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-06-21",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-06-22",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-06-23",
+          "time": null,
+          "result": {
+            "winner": "Chloe Chambers",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Chloe Chambers",
+        "team": "Campos Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Zandvoort Round",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "country": "NL",
+      "official_name": "F1 Academy Zandvoort Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-08-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-08-24",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-08-25",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-08-25",
+          "time": null,
+          "result": {
+            "winner": "Doriane Pin",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Doriane Pin",
+        "team": "Prema Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Singapore Round",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "country": "SG",
+      "official_name": "F1 Academy Singapore Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-09-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-09-20",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-09-21",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-09-22",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Abbi Pulling",
+        "team": "Rodin Motorsport"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Lusail Round",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "F1 Academy Lusail Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-11-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-11-29",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-11-30",
+          "time": null,
+          "result": {
+            "winner": "Doriane Pin",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-12-01",
+          "time": null,
+          "cancelled": true
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Abu Dhabi Round",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "country": "AE",
+      "official_name": "F1 Academy Abu Dhabi Round",
+      "class_label": "F1 Academy",
+      "principal": "R3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-12-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-12-06",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Race 1",
+          "date": "2024-12-07",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R2",
+          "display": "Race 2",
+          "date": "2024-12-07",
+          "time": null,
+          "result": {
+            "winner": "Abbi Pulling",
+            "team": "Rodin Motorsport"
+          }
+        },
+        {
+          "session": "R3",
+          "display": "Race 3",
+          "date": "2024-12-08",
+          "time": null,
+          "result": {
+            "winner": "Maya Weug",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Maya Weug",
+        "team": "Prema Racing"
+      }
+    }
+  ]
+}

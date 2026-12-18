@@ -1,0 +1,266 @@
+{
+  "competition": "F1 Academy",
+  "season": 2027,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Jeddah Round",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "country": "SA",
+      "official_name": "F1 Academy Jeddah Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-03-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-03-19",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-03-20",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-03-21",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Shanghai Round",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "country": "CN",
+      "official_name": "F1 Academy Shanghai Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-04-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-04-16",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-04-17",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-04-18",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Montreal Round",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "CA",
+      "official_name": "F1 Academy Montreal Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-05-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-05-21",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-05-22",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-05-23",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Silverstone Round",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "F1 Academy Silverstone Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-07-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-02",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-07-03",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-07-04",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Budapest Round",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "country": "HU",
+      "official_name": "F1 Academy Budapest Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-07-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-30",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-07-31",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-08-01",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austin Round",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "F1 Academy Austin Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-10-24",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Las Vegas Round",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Paradise",
+      "country": "US",
+      "official_name": "F1 Academy Las Vegas Round",
+      "class_label": "F1 Academy",
+      "principal": "R2",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2027-11-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-11-18",
+          "time": null
+        },
+        {
+          "session": "R1",
+          "display": "Reverse Grid Race",
+          "date": "2027-11-19",
+          "time": null
+        },
+        {
+          "session": "R2",
+          "display": "Feature Race",
+          "date": "2027-11-20",
+          "time": null
+        }
+      ],
+      "result": null
+    }
+  ]
+}
