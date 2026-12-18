@@ -92,3 +92,23 @@ articles' results tables (never hand-typed). 2024 Jeddah R2:
 Doriane Pin finished first on track but was penalised for taking
 the chequered flag twice; Abbi Pulling is the classified winner
 (article results table + prose agree).
+
+## Race start times (2026-12-18, decision-27 pass)
+
+Repo session times are UTC. Documented exact times exist in
+this repo only for the 2026 Shanghai round (from the official
+weekend timetable as compiled at build). The 2025 Shanghai
+races carry APPROXIMATE times (`approx: true`) taken from the
+documented 2026 slots at the same circuit (Sat 13:45 / Sun
+10:40 local) — the same-circuit documented-pattern basis.
+All other rounds' races stay without a time (all-day in the
+calendars) WITH CAUSE: no qualifying source available to this
+project publishes F1 Academy session start times for
+2023–2026 (the Wikipedia season/Grand Prix articles carry
+none, and the series' historical timetables are not in an
+open archive); a single documented weekend does not
+generalise across venues and formats, so no basis is claimed.
+The full race classifications compiled from Wikipedia are
+carried in the race-day event descriptions, so no results
+information is lost. Revisit if the FIA event-timing PDFs
+are ever compiled as a qualifying source.

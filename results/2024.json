@@ -1,184 +1,5520 @@
 {
-  "season": 2024,
-  "license": "CC0-1.0",
-  "sources": [
-    "https://en.wikipedia.org/wiki/2024_F1_Academy_season"
-  ],
-  "rounds": [
-    {
-      "round": 1,
-      "grand_prix": "Jeddah Round",
-      "date": "2024-03-09",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Doriane Pin",
-              "team": "Prema Racing"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        }
+ "season": 2024,
+ "license": "CC0-1.0",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2024_F1_Academy_season"
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "grand_prix": "Jeddah Round",
+   "date": "2024-03-09",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 27,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 19,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 15,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "DNF"
       }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 27.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 19.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 4.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 2.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 1.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 50.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 23.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 2.0,
+       "champion": false
+      }
+     ]
     },
-    {
-      "round": 2,
-      "grand_prix": "Miami Round",
-      "date": "2024-05-05",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        }
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 25,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 5,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 15,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 16,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "DNF"
       }
-    },
-    {
-      "round": 3,
-      "grand_prix": "Barcelona Round",
-      "date": "2024-06-23",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Chloe Chambers",
-              "team": "Campos Racing"
-            }
-          ]
-        }
+     ],
+     "fastest_lap": {
+      "driver": "Doriane Pin",
+      "point": true,
+      "point_driver": "Doriane Pin"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 44.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 33.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 32.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 18.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 15.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 7.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 4.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0.0,
+       "champion": false
       }
-    },
-    {
-      "round": 4,
-      "grand_prix": "Zandvoort Round",
-      "date": "2024-08-25",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Doriane Pin",
-              "team": "Prema Racing"
-            }
-          ]
-        }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 73.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 60.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 35.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 24.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 16.0,
+       "champion": false
       }
-    },
-    {
-      "round": 5,
-      "grand_prix": "Singapore Round",
-      "date": "2024-09-22",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "round": 6,
-      "grand_prix": "Lusail Round",
-      "date": "2024-12-01",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Doriane Pin",
-              "team": "Prema Racing"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "round": 7,
-      "grand_prix": "Abu Dhabi Round",
-      "date": "2024-12-08",
-      "sessions": {
-        "R1": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R2": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Abbi Pulling",
-              "team": "Rodin Motorsport"
-            }
-          ]
-        },
-        "R3": {
-          "classification": [
-            {
-              "pos": 1,
-              "driver": "Maya Weug",
-              "team": "Prema Racing"
-            }
-          ]
-        }
-      }
+     ]
     }
-  ]
+   }
+  },
+  {
+   "round": 2,
+   "grand_prix": "Miami Round",
+   "date": "2024-05-05",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 27,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 3,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "DNF"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Bianca Bustamante",
+      "point": true,
+      "point_driver": "Bianca Bustamante"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 71.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 50.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 41.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 28.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 27.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 21.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 18.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 7.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 5.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 99.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 94.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 62.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 30.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 27.0,
+       "champion": false
+      }
+     ]
+    },
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "DNF"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 99.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 65.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 51.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 40.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 39.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 33.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 30.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 18.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 5.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 1.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 124.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 122.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 82.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 46.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 42.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 3,
+   "grand_prix": "Barcelona Round",
+   "date": "2024-06-23",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "DNF"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 127.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 71.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 55.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 51.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 51.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 51.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 40.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 5.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 2.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 154.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 132.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 115.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 60.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 59.0,
+       "champion": false
+      }
+     ]
+    },
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 26,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 20,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Chloe Chambers",
+      "point": true,
+      "point_driver": "Chloe Chambers"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 147.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 81.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 81.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 63.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 55.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 51.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 14.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 7.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 176.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 153.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 146.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 76.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 73.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 4,
+   "grand_prix": "Zandvoort Round",
+   "date": "2024-08-25",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 175.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 91.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 89.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 81.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 66.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 59.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 14.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 7.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 204.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 180.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 171.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 81.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 80.0,
+       "champion": false
+      }
+     ]
+    },
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Doriane Pin",
+      "point": true,
+      "point_driver": "Doriane Pin"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 190.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 119.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 89.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 85.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 84.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 71.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 18.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 225.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 219.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 192.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 92.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 91.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 5,
+   "grand_prix": "Singapore Round",
+   "date": "2024-09-22",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 27,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 16,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Doriane Pin",
+      "point": true,
+      "point_driver": "Doriane Pin"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 217.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 135.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 102.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 99.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 91.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 79.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 24.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 17.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 9.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 2.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 254.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 252.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 212.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 103.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 100.0,
+       "champion": false
+      }
+     ]
+    },
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 245.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 150.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 120.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 103.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 101.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 87.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 36.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 24.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 22.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 17.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 287.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 280.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 228.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 115.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 109.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 6,
+   "grand_prix": "Lusail Round",
+   "date": "2024-12-01",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Alisha Palmowski",
+       "number": 6,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Doriane Pin",
+      "point": true,
+      "point_driver": "Doriane Pin"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 263.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 178.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 135.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 105.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 103.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 99.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 57.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 44.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 24.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 24.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 17.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 11.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Alisha Palmowski",
+       "number": 6,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 20,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 330.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 304.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 232.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 125.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 122.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 7,
+   "grand_prix": "Abu Dhabi Round",
+   "date": "2024-12-08",
+   "sessions": {
+    "R1": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Abbi Pulling",
+      "point": true,
+      "point_driver": "Abbi Pulling"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 291.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 195.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 141.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 117.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 113.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 103.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 67.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 44.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 26.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 25.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 23.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 17.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Alisha Palmowski",
+       "number": 6,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 20,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 21,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 353.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 332.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 242.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 156.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 136.0,
+       "champion": false
+      }
+     ]
+    },
+    "R2": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 27,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 19,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 15,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 16,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "DNF"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Chloe Chambers",
+      "point": true,
+      "point_driver": "Chloe Chambers"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 318.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 207.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 151.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 132.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 122.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 121.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 73.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 44.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 27.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 26.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 25.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 19.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Alisha Palmowski",
+       "number": 6,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 1.0,
+       "champion": false
+      },
+      {
+       "pos": 20,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 21,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 377.0,
+       "champion": false
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 359.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 269.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 175.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 142.0,
+       "champion": false
+      }
+     ]
+    },
+    "R3": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 26,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 20,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 0,
+       "status": "finished"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Maya Weug",
+      "point": true,
+      "point_driver": "Maya Weug"
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Abbi Pulling",
+       "number": 9,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 338.0,
+       "champion": true
+      },
+      {
+       "pos": 2,
+       "driver": "Doriane Pin",
+       "number": 28,
+       "nationality": "FR",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 217.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "Maya Weug",
+       "number": 64,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 177.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Nerea Martí",
+       "number": 30,
+       "nationality": "ES",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 136.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Hamda Al Qubaisi",
+       "number": 8,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 133.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Chloe Chambers",
+       "number": 14,
+       "nationality": "US",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 122.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Bianca Bustamante",
+       "number": 16,
+       "nationality": null,
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 73.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Lia Block",
+       "number": 57,
+       "nationality": "US",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 44.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Carrie Schreiner",
+       "number": 15,
+       "nationality": "DE",
+       "team": "Campos Racing",
+       "team_nationality": "ES",
+       "points": 34.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Tina Hausmann",
+       "number": 19,
+       "nationality": "CH",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 31.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Emely de Heus",
+       "number": 7,
+       "nationality": "NL",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 29.0,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Aurelia Nobels",
+       "number": 22,
+       "nationality": "BR",
+       "team": "ART Grand Prix",
+       "team_nationality": "FR",
+       "points": 29.0,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Jessica Edgar",
+       "number": 17,
+       "nationality": "GB",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 28.0,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Lola Lovinfosse",
+       "number": 3,
+       "nationality": "FR",
+       "team": "Rodin Motorsport",
+       "team_nationality": "NZ",
+       "points": 19.0,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Amna Al Qubaisi",
+       "number": 88,
+       "nationality": "AE",
+       "team": "MP Motorsport",
+       "team_nationality": "NL",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Nina Gademan",
+       "number": 4,
+       "nationality": "NL",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 13.0,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Alisha Palmowski",
+       "number": 6,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 10.0,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Ella Lloyd",
+       "number": 5,
+       "nationality": "GB",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 8.0,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Logan Hannah",
+       "number": 54,
+       "nationality": "AE",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 1.0,
+       "champion": false
+      },
+      {
+       "pos": 20,
+       "driver": "Courtney Crone",
+       "number": 77,
+       "nationality": "US",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      },
+      {
+       "pos": 21,
+       "driver": "Reema Juffali",
+       "number": 18,
+       "nationality": "SA",
+       "team": "Prema Racing",
+       "team_nationality": "IT",
+       "points": 0.0,
+       "champion": false
+      }
+     ],
+     "standings_teams": [
+      {
+       "pos": 1,
+       "team": "Prema Racing",
+       "nationality": "IT",
+       "points": 423.0,
+       "champion": true
+      },
+      {
+       "pos": 2,
+       "team": "Rodin Motorsport",
+       "nationality": "NZ",
+       "points": 393.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "team": "Campos Racing",
+       "nationality": "ES",
+       "points": 290.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "team": "MP Motorsport",
+       "nationality": "NL",
+       "points": 176.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "team": "ART Grand Prix",
+       "nationality": "FR",
+       "points": 144.0,
+       "champion": false
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

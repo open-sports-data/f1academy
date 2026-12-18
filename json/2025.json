@@ -1,347 +1,349 @@
 {
-  "competition": "F1 Academy",
-  "season": 2025,
-  "license": "CC0-1.0",
-  "rounds": [
+ "competition": "F1 Academy",
+ "season": 2025,
+ "license": "CC0-1.0",
+ "rounds": [
+  {
+   "round": 1,
+   "grand_prix": "Shanghai Round",
+   "circuit": "Shanghai International Circuit",
+   "location": "Shanghai",
+   "country": "CN",
+   "official_name": "F1 Academy Shanghai Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
     {
-      "round": 1,
-      "grand_prix": "Shanghai Round",
-      "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
-      "country": "CN",
-      "official_name": "F1 Academy Shanghai Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-03-21",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-03-21",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-03-22",
-          "time": null,
-          "result": {
-            "winner": "Alisha Palmowski",
-            "team": "Campos Racing"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-03-23",
-          "time": null,
-          "result": {
-            "winner": "Doriane Pin",
-            "team": "Prema Racing"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Doriane Pin",
-        "team": "Prema Racing"
-      }
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-03-21",
+     "time": null
     },
     {
-      "round": 2,
-      "grand_prix": "Jeddah Round",
-      "circuit": "Jeddah Corniche Circuit",
-      "location": "Jeddah",
-      "country": "SA",
-      "official_name": "F1 Academy Jeddah Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-04-18",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-04-18",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-04-19",
-          "time": null,
-          "result": {
-            "winner": "Ella Lloyd",
-            "team": "Rodin Motorsport"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-04-20",
-          "time": null,
-          "result": {
-            "winner": "Maya Weug",
-            "team": "MP Motorsport"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Maya Weug",
-        "team": "MP Motorsport"
-      }
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-03-21",
+     "time": null
     },
     {
-      "round": 3,
-      "grand_prix": "Miami Round",
-      "circuit": "Miami International Autodrome",
-      "location": "Miami Gardens",
-      "country": "US",
-      "official_name": "F1 Academy Miami Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-05-02",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-05-02",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-05-03",
-          "time": null,
-          "result": {
-            "winner": "Doriane Pin",
-            "team": "Prema Racing"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-05-04",
-          "time": null,
-          "cancelled": true
-        }
-      ],
-      "result": null
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-03-22",
+     "time": "05:45",
+     "result": {
+      "winner": "Alisha Palmowski",
+      "team": "Campos Racing"
+     },
+     "approx": true
     },
     {
-      "round": 4,
-      "grand_prix": "Montreal Round",
-      "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
-      "country": "CA",
-      "official_name": "F1 Academy Montreal Round",
-      "class_label": "F1 Academy",
-      "principal": "R3",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-06-13",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-06-13",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-06-14",
-          "time": null,
-          "result": {
-            "winner": "Doriane Pin",
-            "team": "Prema Racing"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-06-14",
-          "time": null,
-          "result": {
-            "winner": "Emma Felbermayr",
-            "team": "Rodin Motorsport"
-          }
-        },
-        {
-          "session": "R3",
-          "display": "Race 3",
-          "date": "2025-06-15",
-          "time": null,
-          "result": {
-            "winner": "Chloe Chambers",
-            "team": "Campos Racing"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Chloe Chambers",
-        "team": "Campos Racing"
-      }
-    },
-    {
-      "round": 5,
-      "grand_prix": "Zandvoort Round",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
-      "country": "NL",
-      "official_name": "F1 Academy Zandvoort Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-08-29",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-08-29",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-08-30",
-          "time": null,
-          "result": {
-            "winner": "Nina Gademan",
-            "team": "Prema Racing"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-08-31",
-          "time": null,
-          "result": {
-            "winner": "Maya Weug",
-            "team": "MP Motorsport"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Maya Weug",
-        "team": "MP Motorsport"
-      }
-    },
-    {
-      "round": 6,
-      "grand_prix": "Singapore Round",
-      "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
-      "country": "SG",
-      "official_name": "F1 Academy Singapore Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-10-03",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-10-03",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-10-04",
-          "time": null,
-          "result": {
-            "winner": "Lia Block",
-            "team": "ART Grand Prix"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-10-05",
-          "time": null,
-          "result": {
-            "winner": "Maya Weug",
-            "team": "MP Motorsport"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Maya Weug",
-        "team": "MP Motorsport"
-      }
-    },
-    {
-      "round": 7,
-      "grand_prix": "Las Vegas Round",
-      "circuit": "Las Vegas Strip Circuit",
-      "location": "Paradise",
-      "country": "US",
-      "official_name": "F1 Academy Las Vegas Round",
-      "class_label": "F1 Academy",
-      "principal": "R2",
-      "sessions": [
-        {
-          "session": "FP",
-          "display": "Free Practice",
-          "date": "2025-11-20",
-          "time": null
-        },
-        {
-          "session": "Q",
-          "display": "Qualifying",
-          "date": "2025-11-20",
-          "time": null
-        },
-        {
-          "session": "R1",
-          "display": "Race 1",
-          "date": "2025-11-21",
-          "time": null,
-          "result": {
-            "winner": "Doriane Pin",
-            "team": "Prema Racing"
-          }
-        },
-        {
-          "session": "R2",
-          "display": "Race 2",
-          "date": "2025-11-22",
-          "time": null,
-          "result": {
-            "winner": "Chloe Chambers",
-            "team": "Campos Racing"
-          }
-        }
-      ],
-      "result": {
-        "winner": "Chloe Chambers",
-        "team": "Campos Racing"
-      }
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-03-23",
+     "time": "02:40",
+     "result": {
+      "winner": "Doriane Pin",
+      "team": "Prema Racing"
+     },
+     "approx": true
     }
-  ]
+   ],
+   "result": {
+    "winner": "Doriane Pin",
+    "team": "Prema Racing"
+   }
+  },
+  {
+   "round": 2,
+   "grand_prix": "Jeddah Round",
+   "circuit": "Jeddah Corniche Circuit",
+   "location": "Jeddah",
+   "country": "SA",
+   "official_name": "F1 Academy Jeddah Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-04-18",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-04-18",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-04-19",
+     "time": null,
+     "result": {
+      "winner": "Ella Lloyd",
+      "team": "Rodin Motorsport"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-04-20",
+     "time": null,
+     "result": {
+      "winner": "Maya Weug",
+      "team": "MP Motorsport"
+     }
+    }
+   ],
+   "result": {
+    "winner": "Maya Weug",
+    "team": "MP Motorsport"
+   }
+  },
+  {
+   "round": 3,
+   "grand_prix": "Miami Round",
+   "circuit": "Miami International Autodrome",
+   "location": "Miami Gardens",
+   "country": "US",
+   "official_name": "F1 Academy Miami Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-05-02",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-05-02",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-05-03",
+     "time": null,
+     "result": {
+      "winner": "Doriane Pin",
+      "team": "Prema Racing"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-05-04",
+     "time": null,
+     "cancelled": true
+    }
+   ],
+   "result": null
+  },
+  {
+   "round": 4,
+   "grand_prix": "Montreal Round",
+   "circuit": "Circuit Gilles Villeneuve",
+   "location": "Montreal",
+   "country": "CA",
+   "official_name": "F1 Academy Montreal Round",
+   "class_label": "F1 Academy",
+   "principal": "R3",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-06-13",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-06-13",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-06-14",
+     "time": null,
+     "result": {
+      "winner": "Doriane Pin",
+      "team": "Prema Racing"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-06-14",
+     "time": null,
+     "result": {
+      "winner": "Emma Felbermayr",
+      "team": "Rodin Motorsport"
+     }
+    },
+    {
+     "session": "R3",
+     "display": "Race 3",
+     "date": "2025-06-15",
+     "time": null,
+     "result": {
+      "winner": "Chloe Chambers",
+      "team": "Campos Racing"
+     }
+    }
+   ],
+   "result": {
+    "winner": "Chloe Chambers",
+    "team": "Campos Racing"
+   }
+  },
+  {
+   "round": 5,
+   "grand_prix": "Zandvoort Round",
+   "circuit": "Circuit Zandvoort",
+   "location": "Zandvoort",
+   "country": "NL",
+   "official_name": "F1 Academy Zandvoort Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-08-29",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-08-29",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-08-30",
+     "time": null,
+     "result": {
+      "winner": "Nina Gademan",
+      "team": "Prema Racing"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-08-31",
+     "time": null,
+     "result": {
+      "winner": "Maya Weug",
+      "team": "MP Motorsport"
+     }
+    }
+   ],
+   "result": {
+    "winner": "Maya Weug",
+    "team": "MP Motorsport"
+   }
+  },
+  {
+   "round": 6,
+   "grand_prix": "Singapore Round",
+   "circuit": "Marina Bay Street Circuit",
+   "location": "Singapore",
+   "country": "SG",
+   "official_name": "F1 Academy Singapore Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-10-03",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-10-03",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-10-04",
+     "time": null,
+     "result": {
+      "winner": "Lia Block",
+      "team": "ART Grand Prix"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-10-05",
+     "time": null,
+     "result": {
+      "winner": "Maya Weug",
+      "team": "MP Motorsport"
+     }
+    }
+   ],
+   "result": {
+    "winner": "Maya Weug",
+    "team": "MP Motorsport"
+   }
+  },
+  {
+   "round": 7,
+   "grand_prix": "Las Vegas Round",
+   "circuit": "Las Vegas Strip Circuit",
+   "location": "Paradise",
+   "country": "US",
+   "official_name": "F1 Academy Las Vegas Round",
+   "class_label": "F1 Academy",
+   "principal": "R2",
+   "sessions": [
+    {
+     "session": "FP",
+     "display": "Free Practice",
+     "date": "2025-11-20",
+     "time": null
+    },
+    {
+     "session": "Q",
+     "display": "Qualifying",
+     "date": "2025-11-20",
+     "time": null
+    },
+    {
+     "session": "R1",
+     "display": "Race 1",
+     "date": "2025-11-21",
+     "time": null,
+     "result": {
+      "winner": "Doriane Pin",
+      "team": "Prema Racing"
+     }
+    },
+    {
+     "session": "R2",
+     "display": "Race 2",
+     "date": "2025-11-22",
+     "time": null,
+     "result": {
+      "winner": "Chloe Chambers",
+      "team": "Campos Racing"
+     }
+    }
+   ],
+   "result": {
+    "winner": "Chloe Chambers",
+    "team": "Campos Racing"
+   }
+  }
+ ]
 }
